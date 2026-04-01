@@ -1,0 +1,170 @@
+@import "https://fonts.googleapis.com/css?family=Share+Tech+Mono";
+@import url("https://fonts.cdnfonts.com/css/digital");
+
+:root {
+  /* 🎨 COLOR SYSTEM */
+  --bg-main: #0f172a;
+  --bg-calculator: #080d27;
+  --bg-display: #000000;
+
+  --text-primary: #00ffc3;
+  --text-secondary: #94a3b8;
+
+  --btn-number: #1e293b;
+  --btn-operator: #28303d;
+  --btn-equals: #1d9d4c;
+  --btn-clear: #ca3939;
+
+  --btn-hover: #334155;
+}
+
+/* Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--bg-main);
+  font-family: "Digital", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Calculator wrapper */
+.calculator {
+  border: 2px solid var(--bg-calculator);
+  padding: 5px;
+  background: var(--bg-display);
+}
+
+/* Display container */
+.display-container {
+  background: var(--bg-display);
+  padding: 5px;
+}
+
+/* Displays */
+.display {
+  width: 100% !important;
+  max-width: 330px;
+  border: none !important;
+  text-align: right;
+  font-family: "Digital", sans-serif;
+  word-wrap: break-word;
+}
+
+/* Expression (top line) */
+#expression-display {
+  min-height: 25px;
+  font-size: 1.05rem;
+  color: var(--text-primary);
+}
+
+/* Main display */
+#display {
+  min-height: 30px;
+  font-size: 1.5rem;
+  color: var(--text-secondary);
+}
+
+/* Button grid EXACT FCC STRUCTURE */
+.btn-container {
+  display: grid;
+  grid-template-columns: repeat(4, 85px);
+  grid-template-rows: repeat(5, 65px);
+}
+
+/* Base button */
+button {
+  border: 1px solid black;
+  font-family:
+    Share Tech Mono,
+    monospace;
+  font-size: 1.2rem;
+  background: var(--btn-number);
+  color: white;
+}
+
+/* Hover */
+button:hover {
+  background: var(--btn-hover);
+  color: black;
+  border: 1px solid gray;
+}
+
+/* Special placements (FCC EXACT) */
+#clear {
+  grid-column: 1 / 3;
+  background: var(--btn-clear);
+}
+
+#divide {
+  grid-column: 3 / 4;
+}
+
+#multiply {
+  grid-column: 4 / 5;
+}
+
+#seven {
+  grid-column: 1;
+}
+#eight {
+  grid-column: 2;
+}
+#nine {
+  grid-column: 3;
+}
+#subtract {
+  grid-column: 4;
+}
+
+#four {
+  grid-column: 1;
+}
+#five {
+  grid-column: 2;
+}
+#six {
+  grid-column: 3;
+}
+#add {
+  grid-column: 4;
+}
+
+#one {
+  grid-column: 1;
+}
+#two {
+  grid-column: 2;
+}
+#three {
+  grid-column: 3;
+}
+
+#equals {
+  grid-column: 4;
+  grid-row: 4 / 6;
+  background: var(--btn-equals);
+}
+
+#zero {
+  grid-column: 1 / 3;
+}
+
+#decimal {
+  grid-column: 3;
+}
+
+/* Operator colors */
+#add,
+#subtract,
+#multiply,
+#divide {
+  background: var(--btn-operator);
+  color: white;
+}
