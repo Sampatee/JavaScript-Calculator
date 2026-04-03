@@ -335,7 +335,7 @@ class App extends Component {
           <Display id="expression-display" output={this.state.expression} />
           <Display
             id="display"
-            output={this.state.output ? this.state.output : 0}
+            output={this.state.output.replace("⋅", "X") || 0}
           />
         </div>
         <div className="btn-container">{btns}</div>

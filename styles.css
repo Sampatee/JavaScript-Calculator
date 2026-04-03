@@ -45,6 +45,8 @@ body {
 .display-container {
   background: var(--bg-display);
   padding: 5px;
+  user-select: none;
+  -moz-user-select: none;
 }
 
 /* Displays */
